@@ -35,17 +35,17 @@ These are some of the technologies and tools that I use:
 <!--START_SECTION:waka-->
 
 ```txt
-From: 01 January 2024 - To: 02 December 2026
+From: 01 January 2024 - To: 04 December 2026
 
-Total Time: 1,941 hrs 35 mins
+Total Time: 1,948 hrs 49 mins
 
-Go                                 1,141 hrs 13 mins     ██████████████▓░░░░░░░░░░   58.78 %
-TypeScript                         164 hrs 57 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 %
-Markdown                           133 hrs 49 mins       █▓░░░░░░░░░░░░░░░░░░░░░░░   06.89 %
-YAML                               94 hrs 39 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   04.88 %
-JSON                               60 hrs 17 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.10 %
-SQL                                44 hrs 57 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.32 %
-Bash                               40 hrs 36 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.09 %
+Go                                 1,144 hrs 17 mins     ██████████████▓░░░░░░░░░░   58.72 %
+TypeScript                         165 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.47 %
+Markdown                           134 hrs 48 mins       █▓░░░░░░░░░░░░░░░░░░░░░░░   06.92 %
+YAML                               95 hrs 41 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   04.91 %
+JSON                               60 hrs 25 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.10 %
+SQL                                45 hrs 34 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.34 %
+Bash                               40 hrs 54 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.10 %
 ```
 
 <!--END_SECTION:waka-->
