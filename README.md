@@ -6,7 +6,7 @@
   </a>
   <!--START_SECTION:wakatime_daily-->
   <a href="https://wakatime.com/@018cc9d5-ad5f-499e-a91c-eec6ac3ebfcf">
-    <img src="https://img.shields.io/badge/Daily%20Average-3%20hrs%2015%20mins-black?logo=wakatime&logoColor=white" alt="WakaTime daily average 3 hrs 15 mins" />
+    <img src="https://img.shields.io/badge/Daily%20Average-3%20hrs%2041%20mins-black?logo=wakatime&logoColor=white" alt="WakaTime daily average 3 hrs 41 mins" />
   </a>
   <!--END_SECTION:wakatime_daily-->
   <img src="https://visitor-badge.laobi.icu/badge?page_id=akmalsyrf.akmalsyrf" alt="Profile visitors" />
@@ -15,10 +15,10 @@
 <p align="start">
   <!--START_SECTION:wakatime_rank-->
   <a href="https://wakatime.com/leaders/?country_code=ID">
-    <img src="https://img.shields.io/badge/Indonesia%20Rank-%23163-black?logo=wakatime&logoColor=white" alt="WakaTime Indonesia Rank #163" />
+    <img src="https://img.shields.io/badge/Indonesia%20Rank-%23164-black?logo=wakatime&logoColor=white" alt="WakaTime Indonesia Rank #164" />
   </a>
   <a href="https://wakatime.com/leaders">
-    <img src="https://img.shields.io/badge/Global%20Rank-%233489-black?logo=wakatime&logoColor=white" alt="WakaTime Global Rank #3489" />
+    <img src="https://img.shields.io/badge/Global%20Rank-%233452-black?logo=wakatime&logoColor=white" alt="WakaTime Global Rank #3452" />
   </a>
   <!--END_SECTION:wakatime_rank-->
 </p>
@@ -57,10 +57,10 @@ Coding time by OS · last 7 days
 <p align="start">
 <!--START_SECTION:wakatime_os-->
   <a href="https://wakatime.com/@018cc9d5-ad5f-499e-a91c-eec6ac3ebfcf">
-    <img src="https://img.shields.io/badge/Linux-13%20hrs%2035%20mins%20%C2%B7%2079%25-black?logo=wakatime&logoColor=white" alt="WakaTime OS: Linux 13 hrs 35 mins · 79%" />
+    <img src="https://img.shields.io/badge/Linux-14%20hrs%2057%20mins%20%C2%B7%2074%25-black?logo=wakatime&logoColor=white" alt="WakaTime OS: Linux 14 hrs 57 mins · 74%" />
   </a>
   <a href="https://wakatime.com/@018cc9d5-ad5f-499e-a91c-eec6ac3ebfcf">
-    <img src="https://img.shields.io/badge/Mac-3%20hrs%2031%20mins%20%C2%B7%2021%25-black?logo=wakatime&logoColor=white" alt="WakaTime OS: Mac 3 hrs 31 mins · 21%" />
+    <img src="https://img.shields.io/badge/Mac-5%20hrs%2018%20mins%20%C2%B7%2026%25-black?logo=wakatime&logoColor=white" alt="WakaTime OS: Mac 5 hrs 18 mins · 26%" />
   </a>
   <!--END_SECTION:wakatime_os-->
 </p>
@@ -72,7 +72,7 @@ AI-assisted coding · last 7 days
 <p align="start">
 <!--START_SECTION:wakatime_ai-->
   <a href="https://wakatime.com/@018cc9d5-ad5f-499e-a91c-eec6ac3ebfcf">
-    <img src="https://img.shields.io/badge/AI%20Coding-16%20hrs%2028%20mins-black?logo=wakatime&logoColor=white" alt="WakaTime AI coding time: 16 hrs 28 mins" />
+    <img src="https://img.shields.io/badge/AI%20Coding-19%20hrs%2032%20mins-black?logo=wakatime&logoColor=white" alt="WakaTime AI coding time: 19 hrs 32 mins" />
   </a>
   <a href="https://wakatime.com/@018cc9d5-ad5f-499e-a91c-eec6ac3ebfcf">
     <img src="https://img.shields.io/badge/AI%20Share-96%25-black?logo=wakatime&logoColor=white" alt="WakaTime AI share of coding time: 96%" />
