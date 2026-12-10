@@ -93,10 +93,10 @@ Language learning · live streak
     <img src="https://img.shields.io/badge/Streak-762%20days-58CC02?logo=duolingo&logoColor=white" alt="Duolingo streak: 762 days" />
   </a>
   <a href="https://www.duolingo.com/profile/akmalsyrf_">
-    <img src="https://img.shields.io/badge/Total%20XP-1%2C045%2C667-58CC02?logo=duolingo&logoColor=white" alt="Duolingo total XP: 1,045,667" />
+    <img src="https://img.shields.io/badge/Total%20XP-1%2C047%2C264-58CC02?logo=duolingo&logoColor=white" alt="Duolingo total XP: 1,047,264" />
   </a>
   <a href="https://www.duolingo.com/profile/akmalsyrf_">
-    <img src="https://img.shields.io/badge/Weekly%20XP-16%2C604-58CC02?logo=duolingo&logoColor=white" alt="Duolingo weekly XP: 16,604" />
+    <img src="https://img.shields.io/badge/Weekly%20XP-18%2C201-58CC02?logo=duolingo&logoColor=white" alt="Duolingo weekly XP: 18,201" />
   </a>
 </p>
 
