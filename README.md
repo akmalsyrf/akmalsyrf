@@ -35,7 +35,7 @@ These are some of the technologies and tools that I use:
 <!--START_SECTION:waka-->
 
 ```txt
-From: 01 January 2024 - To: 09 December 2026
+From: 01 January 2024 - To: 10 December 2026
 
 Total Time: 1,962 hrs 55 mins
 
