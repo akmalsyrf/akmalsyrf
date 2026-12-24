@@ -49,3 +49,9 @@ jobs:
           DUOLINGO_JWT: ${{ secrets.DUOLINGO_JWT }}
           SECTION_NAME: duolingo
           LAYOUT: two_rows
+          SHOW_TOTAL_XP: false
+          SHOW_WEEKLY_XP: false
+          SHOW_WEEKLY_TIME: true
+          SHOW_TOTAL_TIME: true
+          SHOW_WEEKLY_SESSIONS: true
+          SHOW_TOTAL_SESSIONS: true
