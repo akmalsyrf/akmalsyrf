@@ -15,10 +15,10 @@
 <p align="start">
   <!--START_SECTION:wakatime_rank-->
   <a href="https://wakatime.com/leaders/?country_code=ID">
-    <img src="https://img.shields.io/badge/Indonesia%20Rank-%2359-black?logo=wakatime&logoColor=white" alt="WakaTime Indonesia Rank #59" />
+    <img src="https://img.shields.io/badge/Indonesia%20Rank-%2322-black?logo=wakatime&logoColor=white" alt="WakaTime Indonesia Rank #22" />
   </a>
   <a href="https://wakatime.com/leaders">
-    <img src="https://img.shields.io/badge/Global%20Rank-%231273-black?logo=wakatime&logoColor=white" alt="WakaTime Global Rank #1273" />
+    <img src="https://img.shields.io/badge/Global%20Rank-%23512-black?logo=wakatime&logoColor=white" alt="WakaTime Global Rank #512" />
   </a>
   <!--END_SECTION:wakatime_rank-->
 </p>
