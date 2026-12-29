@@ -90,13 +90,13 @@ Language learning · live streak
 <!--START_SECTION:duolingo-->
 <p align="start">
   <a href="https://www.duolingo.com/profile/akmalsyrf_">
-    <img src="https://img.shields.io/badge/Streak-780%20days-58CC02?logo=duolingo&logoColor=white" alt="Duolingo streak: 780 days" />
+    <img src="https://img.shields.io/badge/Streak-781%20days-58CC02?logo=duolingo&logoColor=white" alt="Duolingo streak: 781 days" />
   </a>
   <a href="https://www.duolingo.com/profile/akmalsyrf_">
     <img src="https://img.shields.io/badge/Weekly%20Time-1h%2017m-58CC02?logo=duolingo&logoColor=white" alt="Duolingo weekly play time: 1h 17m" />
   </a>
   <a href="https://www.duolingo.com/profile/akmalsyrf_">
-    <img src="https://img.shields.io/badge/Weekly%20Sessions-696-58CC02?logo=duolingo&logoColor=white" alt="Duolingo weekly sessions: 696" />
+    <img src="https://img.shields.io/badge/Weekly%20Sessions-685-58CC02?logo=duolingo&logoColor=white" alt="Duolingo weekly sessions: 685" />
   </a>
 </p>
 
@@ -108,10 +108,10 @@ Language learning · live streak
     <img src="https://img.shields.io/badge/Learning-Japanese-58CC02?logo=duolingo&logoColor=white" alt="Duolingo learning: Japanese" />
   </a>
   <a href="https://www.duolingo.com/profile/akmalsyrf_">
-    <img src="https://img.shields.io/badge/Total%20Time-222h%2053m-58CC02?logo=duolingo&logoColor=white" alt="Duolingo total play time: 222h 53m" />
+    <img src="https://img.shields.io/badge/Total%20Time-223h%205m-58CC02?logo=duolingo&logoColor=white" alt="Duolingo total play time: 223h 5m" />
   </a>
   <a href="https://www.duolingo.com/profile/akmalsyrf_">
-    <img src="https://img.shields.io/badge/Total%20Sessions-35%2C874-58CC02?logo=duolingo&logoColor=white" alt="Duolingo total sessions: 35,874" />
+    <img src="https://img.shields.io/badge/Total%20Sessions-35%2C944-58CC02?logo=duolingo&logoColor=white" alt="Duolingo total sessions: 35,944" />
   </a>
 </p>
 <!--END_SECTION:duolingo-->
