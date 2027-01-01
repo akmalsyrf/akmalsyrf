@@ -87,13 +87,13 @@ Language learning · live streak
 <!--START_SECTION:duolingo-->
 <p align="start">
   <a href="https://www.duolingo.com/profile/akmalsyrf_">
-    <img src="https://img.shields.io/badge/Streak-784%20days-58CC02?logo=duolingo&logoColor=white" alt="Duolingo streak: 784 days" />
+    <img src="https://img.shields.io/badge/Streak-785%20days-58CC02?logo=duolingo&logoColor=white" alt="Duolingo streak: 785 days" />
   </a>
   <a href="https://www.duolingo.com/profile/akmalsyrf_">
-    <img src="https://img.shields.io/badge/Weekly%20Time-1h%2016m-58CC02?logo=duolingo&logoColor=white" alt="Duolingo weekly play time: 1h 16m" />
+    <img src="https://img.shields.io/badge/Weekly%20Time-1h%2014m-58CC02?logo=duolingo&logoColor=white" alt="Duolingo weekly play time: 1h 14m" />
   </a>
   <a href="https://www.duolingo.com/profile/akmalsyrf_">
-    <img src="https://img.shields.io/badge/Weekly%20Sessions-552-58CC02?logo=duolingo&logoColor=white" alt="Duolingo weekly sessions: 552" />
+    <img src="https://img.shields.io/badge/Weekly%20Sessions-487-58CC02?logo=duolingo&logoColor=white" alt="Duolingo weekly sessions: 487" />
   </a>
 </p>
 
@@ -105,10 +105,10 @@ Language learning · live streak
     <img src="https://img.shields.io/badge/Learning-Japanese-58CC02?logo=duolingo&logoColor=white" alt="Duolingo learning: Japanese" />
   </a>
   <a href="https://www.duolingo.com/profile/akmalsyrf_">
-    <img src="https://img.shields.io/badge/Total%20Time-223h%2037m-58CC02?logo=duolingo&logoColor=white" alt="Duolingo total play time: 223h 37m" />
+    <img src="https://img.shields.io/badge/Total%20Time-223h%2046m-58CC02?logo=duolingo&logoColor=white" alt="Duolingo total play time: 223h 46m" />
   </a>
   <a href="https://www.duolingo.com/profile/akmalsyrf_">
-    <img src="https://img.shields.io/badge/Total%20Sessions-36%2C164-58CC02?logo=duolingo&logoColor=white" alt="Duolingo total sessions: 36,164" />
+    <img src="https://img.shields.io/badge/Total%20Sessions-36%2C187-58CC02?logo=duolingo&logoColor=white" alt="Duolingo total sessions: 36,187" />
   </a>
 </p>
 <!--END_SECTION:duolingo-->
