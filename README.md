@@ -35,9 +35,9 @@ These are some of the technologies and tools that I use:
 <!--START_SECTION:waka-->
 
 ```txt
-From: 01 January 2024 - To: 31 December 2026
+From: 01 January 2024 - To: 01 January 2027
 
-Total Time: 2,040 hrs 31 mins
+Total Time: 2,040 hrs 32 mins
 
 Go                                 1,160 hrs 56 mins     ██████████████▒░░░░░░░░░░   56.89 %
 TypeScript                         189 hrs 23 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   09.28 %
